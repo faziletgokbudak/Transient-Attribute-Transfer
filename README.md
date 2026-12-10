@@ -1,12 +1,14 @@
-# Transient-Attribute-Transfer
-This repository contains all the necessary information to reproduce the results discussed in Chapter 4 of my PhD Thesis. 
+# Text-guided Transient Attribute Transfer
+[Poster (WiML @ NeurIPS'24)](https://faziletgokbudak.github.io/assets/pdf/WiML_TAT.pdf)
 
-Zero-shot Transient Attribute Transfer is an exploratory research that was accepted at Women in Machine Learning Workshop (NeurIPS'24).
+Changing a scene's time of day, weather or season with text-conditioned diffusion models (Stable Diffusion v1.5 and ControlNet), both by fine-tuning and zero-shot with DDIM inversion.
+
+This repository contains all the necessary information to reproduce the results discussed in Chapter 4 of my PhD thesis. This exploratory work was accepted at the Women in Machine Learning (WiML) Workshop at NeurIPS'24.
 
 ## Dataset and Finetuning
 The dataset I utilised for all the experiments can be found [here](http://transattr.cs.brown.edu/). This dataset (TAT) contains 8571 images from 101 webcams, all annotated with 40 attribute labels [1].
 
-To finetune both Stable Diffusion v1.5 and ControlNet, I first created a paired set using the annotations as the associated text prompts. You can find my custom dataset [here](https://huggingface.co/datasets/faziletgokbudak/instructpix2pix-image-attribute-transfer). I wrote the "tat_data_prep.py" script to prepare this set from the original dataset. The publi
+To finetune both Stable Diffusion v1.5 and ControlNet, I first created a paired set using the annotations as the associated text prompts. You can find my custom dataset [here](https://huggingface.co/datasets/faziletgokbudak/instructpix2pix-image-attribute-transfer). I wrote the "tat_data_prep.py" script to prepare this set from the original dataset.
 
 ![Finetuning - Overview](TAT-overview.png)
 
